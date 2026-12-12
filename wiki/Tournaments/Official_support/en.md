@@ -209,7 +209,7 @@ A third party **must** be able to get the same results without needing undisclos
 
 #### Automated refereeing
 
-The use of automated refereeing tools is permitted *with some caveats to reflect their cutting-edge nature*. Automated refereeing tools, including bots, **may** receive approval for use in badged tournaments so long as certain requirements are met.
+The use of automated refereeing tools is permitted *with some caveats to reflect their cutting-edge nature*. Automated refereeing tools, including bots, **may** receive approval for use in officially supported tournaments so long as certain requirements are met.
 
 In addition to the expectations for programs above, automated refereeing tools **must** also adhere to the following expectations:
 
@@ -231,17 +231,17 @@ Requirements fall into three groups:
 
 ### Hard requirements
 
-The **Badge** column lists what every badged tournament **must** fulfil. The **Tri-badge** column lists what a tournament requesting [top-three badges](#tri-badge) **must** fulfil. This includes everything in the **Badge** column unless noted otherwise.
+The **Badge** column lists what every officially supported tournament **must** fulfil. The **Tri-badge** column lists what a tournament requesting [top-three badges](#tri-badge) **must** fulfil. This includes everything in the **Badge** column unless noted otherwise.
 
 | ID | Requirement | Badge | Tri-badge | See also |
 | :-: | :-- | :-: | :-: | :-- |
 | H1 | The tournament series runs no more than twice per year. | Required | Required | [Eligibility criteria](#eligibility-criteria) |
 | H2 | The format meets the minimum size expectations. | Required | Required | [Eligibility criteria](#eligibility-criteria) |
 | H3 | Any rank restrictions fall within the permitted ranges. | Required | See H4 | [Eligibility criteria](#eligibility-criteria) |
-| H4 | The tournament is open rank. | - | Required | [Top-three badges](#tri-badge) |
+| H4 | The tournament is open rank. | — | Required | [Top-three badges](#tri-badge) |
 | H5 | Any regional restriction is reasonable. | Required | Required | [Eligibility criteria](#eligibility-criteria) |
-| H6 | Regionally restricted tournaments meet the [regional eligibility](#regional-eligibility) threshold (at least 50% of permitted countries are eligible). | - | Required | [Regional eligibility](#regional-eligibility) |
-| H7 | At least 80% of all matches, excluding qualifiers, receive a full broadcast.[^full-broadcast] | - | Required | - |
+| H6 | Regionally restricted tournaments meet the [regional eligibility](#regional-eligibility) threshold (at least 50% of permitted countries are eligible). | — | Required | [Regional eligibility](#regional-eligibility) |
+| H7 | At least 80% of all matches, excluding qualifiers, receive a full broadcast.[^full-broadcast] | — | Required | — |
 | H8 | No beatmaps under a DMCA takedown are used. | Required | Required | [Eligibility criteria](#eligibility-criteria) |
 | H9 | All mappools follow the [content usage permissions](/wiki/Rules/Content_usage_permissions), or proof of artist permission is provided. | Required | Required | [Eligibility criteria](#eligibility-criteria) |
 | H10 | The tournament theme, sponsors and promotional material do not violate the [community rules](/wiki/Rules). | Required | Required | [Regulations](#regulations) |
@@ -251,28 +251,28 @@ The **Badge** column lists what every badged tournament **must** fulfil. The **T
 | H14 | No personal information was collected outside the permitted exceptions. | Required | Required | [Eligibility criteria](#eligibility-criteria) |
 | H15 | A dedicated referee was present at every match, or approved [automated refereeing](#automated-refereeing) tools were used with a referee on call. | Required | Required | [Regulations](#regulations) |
 | H16 | No staff in disallowed roles played in the tournament. | Required | Required | [Staff expectations](#staff-expectations) |
-| H17 | No more than 50% of bracket stage matches ended in unpreventable forfeits.[^unpreventable-forfeit] | Required | See H18 | - |
-| H18 | No more than 25% of bracket stage matches ended in unpreventable forfeits.[^unpreventable-forfeit] | - | Required | - |
-| H19 | Any third-party filtering or seeding tools are open-source, documented, and received prior approval from the Tournament Committee. | Required | Required | [Programs](#programs) |
-| H20 | No manual adjustments were made to player or team seeding. | Required | Required | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
-| H21 | The seeding method is documented publicly. | Required | Required | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
-| H22 | Seeding can be reproduced by any independent third party. | Required | Required | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
-| H23 | The forum thread **and** tournament website (where applicable) contain a link to the [tournament reports form](https://tcomm.hivie.tn/reports/create). | Required | Required | [Regulations](#regulations) |
-| H24 | All rule changes were communicated clearly to all participants ahead of time. | Required | Required | [Regulations](#regulations) |
-| H25 | All tournament-affiliated platforms (Discord servers, social media accounts, websites, etc.) adhere to the [osu! community rules](/wiki/Rules). | Required | Required | [Regulations](#regulations) |
+| H17 | Any tournament or staffing bans among staff were properly disclosed and handled. | Required | Required | [Staff expectations](#staff-expectations) |
+| H18 | No more than 50% of bracket stage matches ended in unpreventable forfeits.[^unpreventable-forfeit] | Required | See H18 | — |
+| H19 | No more than 25% of bracket stage matches ended in unpreventable forfeits.[^unpreventable-forfeit] | — | Required | — |
+| H20 | Any third-party filtering or seeding tools are open-source, documented, and received prior approval from the Tournament Committee. | Required | Required | [Programs](#programs) |
+| H21 | No manual adjustments were made to player or team seeding. | Required | Required | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
+| H22 | The seeding method is documented publicly. | Required | Required | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
+| H23 | Seeding can be reproduced by any independent third party. | Required | Required | [Registrant filtering and seeding](#registrant-filtering-and-seeding) |
+| H24 | The forum thread **and** tournament website (where applicable) contain a link to the [tournament reports form](https://tcomm.hivie.tn/reports/create). | Required | Required | [Regulations](#regulations) |
+| H25 | All rule changes were communicated clearly to all participants ahead of time. | Required | Required | [Regulations](#regulations) |
+| H26 | All tournament-affiliated platforms (Discord servers, social media accounts, websites, etc.) adhere to the [osu! community rules](/wiki/Rules). | Required | Required | [Regulations](#regulations) |
 
 ### Soft requirements
 
-Soft requirements apply to all badged tournaments, including those requesting tri-badge. They must be in place by the time review concludes.
+Soft requirements apply to all officially supported tournaments, including those requesting tri-badge. They must be in place by the time review concludes.
 
 | ID | Requirement | See also |
 | :-: | :-- | :-- |
-| S1 | Any tournament or staffing bans among staff were properly disclosed and handled. | [Staff expectations](#staff-expectations) |
-| S2 | Staff lists are public, easily accessible, up to date, and synchronised across all sources. | [Staff expectations](#staff-expectations) |
-| S3 | A public match history includes multiplayer links for every match. | [Regulations](#regulations) |
-| S4 | The badge follows the posted quality and formatting standards. | [Design requirements](#design-requirements) |
-| S5 | Mappools remain fully visible after the tournament concludes. | [Regulations](#regulations) |
-| S6 | Qualifier results are publicly available, where applicable. | [Regulations](#regulations) |
+| S1 | Staff lists are public, easily accessible, up to date, and synchronised across all sources. | [Staff expectations](#staff-expectations) |
+| S2 | A public match history includes multiplayer links for every match. | [Regulations](#regulations) |
+| S3 | The badge follows the posted quality and formatting standards. | [Design requirements](#design-requirements) |
+| S4 | Mappools remain fully visible after the tournament concludes. | [Regulations](#regulations) |
+| S5 | All match results, including Qualifiers, are publicly available, where applicable. | [Regulations](#regulations) |
 
 ### Tri-badge
 
@@ -284,18 +284,18 @@ These criteria are preliminary and are subject to change at the discretion of th
 
 #### Scoring criteria
 
-These criteria help organisers judge whether their tournament is likely to reach the top-three standard. Yes/no criteria are worth 1 point if met and 0 if not. Scaled criteria are scored by the committee and may contribute a variable number of points, the range of which will be noted below.
+These criteria help organisers judge whether their tournament is likely to reach the top-three standard. The criteria are scored by the committee and may contribute a variable number of points, the range of which will be noted below.
 
-Tournaments reaching a total of **45 points** and not skipping more than 3 categories are likely to be considered for top-three badges. This total is a guideline to help organisers assess their own tournament, **not** a guarantee: the final decision rests with the osu! team and Tournament Committee.
+Tournaments reaching a total of **45 points** with more than three categories above 0 points are likely to be considered for top-three badges. This total is a guideline to help organisers assess their own tournament, **not** a guarantee: the final decision rests with the osu! team and Tournament Committee.
 
 | ID | Criterion | Scoring |
 | :-: | :-- | :-: |
-| T1 | At least 30% of mappool tracks are already licensed [Featured Artist](/wiki/People/Featured_Artists) tracks | Yes/No |
-| T2 | Original music was commissioned for the tournament | Yes/No |
-| T3 | A wiki page was created for the tournament | Yes/No |
-| T4 | The tournament completed full news post support | Yes/No |
-| T5 | The tournament received in-game banner support | Yes/No |
-| T6 | Mappool showcases were produced | Yes/No |
+| T1 | At least 30% of mappool tracks are already licensed [Featured Artist](/wiki/People/Featured_Artists) tracks | 0–1 |
+| T2 | Original music was commissioned for the tournament | 0–1 |
+| T3 | A wiki page was created for the tournament | 0–1 |
+| T4 | The tournament completed full news post support | 0–1 |
+| T5 | The tournament received in-game banner support | 0–1 |
+| T6 | Mappool showcases were produced | 0–1 |
 | T7 | Website/Spreadsheet design & functionality | 0–10 |
 | T8 | Clean, well-organised public documentation, spreadsheet, or website with full match data, statistics, and pick/ban history | 0–10 |
 | T9 | Quality of custom beatmaps | 0–10 |
@@ -384,7 +384,7 @@ Once the request is received, the account support team will return a list of use
 
 #### Registrants
 
-Hosts **must** attach a spreadsheet or a CSV file that lists registrants for screening.
+Hosts **must** attach a CSV file that lists registrants for screening.
 
 - For solo tournaments, include the `username` and `user_id` on each line.
 - For team-based tournaments, include `username`, `team_name` and `user_id`, and group players by team.
@@ -451,7 +451,6 @@ Main-menu banners are hyperlinked images which appear in-game and on the home pa
 To receive main-menu banners, the following additional criteria **must** be met:
 
 - All rules, communications, livestreams, commentary, match results and other aspects of the tournament **must** be in English.
-- The tournament **must not** be restricted to a specific geographic region, **unless** it features a LAN event.
 - The viewership of tournament livestreams is, or is expected to be, **above average** compared to other tournaments of the same mode.
 - The tournament is nearing its conclusion (e.g. at Quarterfinals or above and it started on Round of 32).
 - Hosts are able to provide match and livestream schedules ahead of time.
